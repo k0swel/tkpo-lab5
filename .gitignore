@@ -1,0 +1,10 @@
+*.a
+lab5
+Makefile
+*.json
+**/*CMake*
+**/*cmake*
+*.txt
+!CMakeLists.txt
+_deps/
+./build/
